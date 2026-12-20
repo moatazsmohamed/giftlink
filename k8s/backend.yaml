@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: giftlink-backend
+  labels:
+    app: giftlink-backend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: giftlink-backend
+  template:
+    metadata:
+      labels:
+        app: giftlink-backend
+    spec:
+      containers:
+        - name: giftlink-backend
+          image: us.icr.io/<your-namespace>/giftlink-backend:1
+          ports:
+            - containerPort: 3060
+          env:
+            - name: MONGO_URL
+              value: mongodb://mongo:27017
+            - name: JWT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: giftlink-secret
+                  key: jwt-secret
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: giftlink-backend
+spec:
+  selector:
+    app: giftlink-backend
+  ports:
+    - port: 3060
+      targetPort: 3060
+  type: ClusterIP
