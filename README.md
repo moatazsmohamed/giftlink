@@ -61,3 +61,7 @@ the first time the backend starts.
 
 See `docs/deployment.md` for the container and deployment steps (GitHub Actions CI/CD,
 Kubernetes for the backend, IBM Cloud Code Engine for the frontend).
+
+## Local integration review
+
+Use a disposable database and accounts. Check list/search/detail, register/login, profile updates with and without a session, and the sentiment response separately. The backend and frontend need distinct listening ports if the sentiment service is run alongside them. Check the actual workflow output in [Actions](https://github.com/moatazsmohamed/giftlink/actions); this course project is not a production security certification.
