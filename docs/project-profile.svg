@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">GiftLink — repository profile</title>
+<desc id="desc">Share gifts. Find a new home for them. Decorative graphic using the existing project palette; not a product screenshot.</desc>
+<rect width="1200" height="310" rx="20" fill="#f4f4f4"/><rect x="1" y="1" width="1198" height="308" rx="19" fill="none" stroke="#0056b3" stroke-opacity=".36"/>
+<path d="M0 302h1200" stroke="#0056b3" stroke-width="8" opacity=".72"/>
+<circle cx="1150" cy="0" r="220" fill="#009688" opacity=".09"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="66" y="68" fill="#0056b3" font-size="15" font-weight="700" letter-spacing="3">IBM FULL-STACK JAVASCRIPT CAPSTONE</text>
+<text x="64" y="141" fill="#333333" font-size="57" font-weight="700" letter-spacing="-1.2">GiftLink</text>
+<text x="66" y="192" fill="#6c757d" font-size="23">Share gifts. Find a new home for them.</text>
+<rect x="66" y="230" width="9" height="9" rx="2" fill="#0056b3"/><text x="85" y="240" fill="#333333" font-size="14" letter-spacing="2" opacity=".78">PROJECT PROFILE / SOURCE REPOSITORY</text>
+</g><g fill="none" stroke-width="16" stroke-linecap="round" opacity=".65"><path d="M879 188l-16-16a44 44 0 0 1 62-62l40 40a44 44 0 0 1 0 62" stroke="#0056b3"/><path d="M1105 120l16 16a44 44 0 0 1-62 62l-40-40a44 44 0 0 1 0-62" stroke="#009688"/><path d="M961 188l85-85" stroke="#0056b3" stroke-opacity=".38"/></g></svg>

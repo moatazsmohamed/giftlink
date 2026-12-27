@@ -1,3 +1,29 @@
+<!-- project-profile:20261227:start -->
+<p align="center"><img src="docs/project-profile.svg" alt="GiftLink: Share gifts. Find a new home for them." width="100%" /></p>
+
+<div align="center">
+
+**A gift-sharing web application built as an IBM Full-Stack JavaScript capstone.**
+
+[Architecture and deployment](docs/deployment.md) · [User stories](docs/user-stories.md) · [Frontend](giftlink-frontend/) · [Backend](giftlink-backend/)
+
+</div>
+
+## Project profile
+
+Educational full-stack project with a React frontend, Express/MongoDB API and a separate sentiment-analysis service.
+
+- Browse, search, filter and view gift listings
+- Account registration, login and profile-update routes
+- Backend REST API and independent sentiment endpoint
+- React, Node.js, Express and MongoDB
+
+**Repository status:** Course capstone • local development and deployment notes are documented; not a commercial service.
+
+<!-- project-profile:20261227:end -->
+
+---
+
 # GiftLink - Full Stack Capstone
 
 Final project for the IBM Full-Stack JavaScript Developer professional certificate
